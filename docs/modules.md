@@ -52,6 +52,8 @@ The module provides a series of functions that will extract specific fields from
 
 This module provides a way to programmatically interact with Wikidata or another Wikibase instance. It is mostly based on [WikibaseIntegrator](https://wikibaseintegrator.readthedocs.io/en/stable/) and requires specific username-password or API keys credentials.
 
+The code and workflow has been substantially improved in version 0.7 thanks to Claude Sonnet 5.5, generating logs and optimizing the number of API calls to Wikidata.
+
 #### Authentication
 
 In order to avoid Too Many Requests errors from the API endpoint, we advise to create an account on Wikidata (or another Wikibase instance).
@@ -68,7 +70,7 @@ These scripts provide a controlled way to enrich your catalogue's authorities fr
 - [Add metadata from authority's external URIs field][pyreslib.wikidata.external_sources_metadata_authorities], such as source name, entity label (Wikidata only) and id value. You can customize the external sources list via `data/mappings/lod/external_identifiers.json` mapping.
 - [Enhance authorities via Wikidata properties][pyreslib.wikidata.enhance_authorities_via_wikidata] by establishing a mapping between properties and umbrella terms. The mapping CSV is available at `data/mappings/wikidata/wikidata-koha-properties.csv`.
 
-The methods do not direct update the Koha catalogue. Instead, they generate `backup_auth` and `changed_auth` lists of dictionaries which are stored locally as JSON files. Once the user has manually checked the integrity of the data via sampling, the new records can be updated via [pyreslib.wikidata.update_enhanced_authorities][].
+The methods do not direct update the Koha catalogue. Instead, they generate `runs` which are stored locally as JSON files. Once the user has manually checked the integrity of the data via sampling, the new records can be updated via [pyreslib.wikidata.update_enhanced_authorities][].
 
 #### Mapping Wikidata properties URIs
 
@@ -142,6 +144,7 @@ This module allows to ingest Koha authorities and bibliographic records into Ome
 - [Import Koha authorities via public report into Omeka S items][pyreslib.omekas.import_koha_authorities_to_omekas_from_report]
 - [Import Koha bibliographic records via public report into Omeka S items][pyreslib.omekas.import_koha_biblios_to_omekas_from_report]
 
-### ResourceSpace
+### Zenodo
 
-Still in development...
+This module is still in development. It allows to create dispositions, add files and metadata to them and eventually publish them via the [Zenodo API](https://help.zenodo.org/docs/).
+

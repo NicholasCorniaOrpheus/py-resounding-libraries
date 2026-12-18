@@ -1,0 +1,548 @@
+{
+  "http://www.wikidata.org/entity/Q100539888": [
+    "http://www.wikidata.org/entity/Q28495286"
+  ],
+  "http://www.wikidata.org/entity/Q100707292": [
+    "http://www.wikidata.org/entity/Q585969"
+  ],
+  "http://www.wikidata.org/entity/Q101567652": [
+    "http://www.wikidata.org/entity/Q1628293"
+  ],
+  "http://www.wikidata.org/entity/Q101579657": [
+    "http://www.wikidata.org/entity/Q191823"
+  ],
+  "http://www.wikidata.org/entity/Q103600172": [
+    "http://www.wikidata.org/entity/Q980383"
+  ],
+  "http://www.wikidata.org/entity/Q104376658": [
+    "http://www.wikidata.org/entity/Q2389736"
+  ],
+  "http://www.wikidata.org/entity/Q105652933": [
+    "http://www.wikidata.org/entity/Q587027"
+  ],
+  "http://www.wikidata.org/entity/Q106211908": [
+    "http://www.wikidata.org/entity/Q1129422"
+  ],
+  "http://www.wikidata.org/entity/Q1062433": [
+    "http://www.wikidata.org/entity/Q17172850"
+  ],
+  "http://www.wikidata.org/entity/Q106302506": [
+    "http://www.wikidata.org/entity/Q189388"
+  ],
+  "http://www.wikidata.org/entity/Q106512734": [
+    "http://www.wikidata.org/entity/Q190172"
+  ],
+  "http://www.wikidata.org/entity/Q106565196": [
+    "http://www.wikidata.org/entity/Q1144761"
+  ],
+  "http://www.wikidata.org/entity/Q106604158": [
+    "http://www.wikidata.org/entity/Q182718"
+  ],
+  "http://www.wikidata.org/entity/Q106638895": [
+    "http://www.wikidata.org/entity/Q1467960"
+  ],
+  "http://www.wikidata.org/entity/Q106786801": [
+    "http://www.wikidata.org/entity/Q810515"
+  ],
+  "http://www.wikidata.org/entity/Q107161894": [
+    "http://www.wikidata.org/entity/Q1999898"
+  ],
+  "http://www.wikidata.org/entity/Q1075651": [
+    "http://www.wikidata.org/entity/Q52954"
+  ],
+  "http://www.wikidata.org/entity/Q107590560": [
+    "http://www.wikidata.org/entity/Q185041"
+  ],
+  "http://www.wikidata.org/entity/Q107849393": [
+    "http://www.wikidata.org/entity/Q8371"
+  ],
+  "http://www.wikidata.org/entity/Q107888647": [
+    "http://www.wikidata.org/entity/Q83509"
+  ],
+  "http://www.wikidata.org/entity/Q109250234": [
+    "http://www.wikidata.org/entity/Q17172850"
+  ],
+  "http://www.wikidata.org/entity/Q109942800": [
+    "http://www.wikidata.org/entity/Q145971",
+    "http://www.wikidata.org/entity/Q1091329"  
+  ],
+  "http://www.wikidata.org/entity/Q110104593": [
+    "http://www.wikidata.org/entity/Q8355"
+  ],
+  "http://www.wikidata.org/entity/Q110244331": [
+    "http://www.wikidata.org/entity/Q322675"
+  ],
+  "http://www.wikidata.org/entity/Q110412379": [
+    "http://www.wikidata.org/entity/Q723720"
+  ],
+  "http://www.wikidata.org/entity/Q110818502": [
+    "http://www.wikidata.org/entity/Q221769"
+  ],
+  "http://www.wikidata.org/entity/Q110829086": [
+    "http://www.wikidata.org/entity/Q209554"
+  ],
+  "http://www.wikidata.org/entity/Q111213128": [
+    "http://www.wikidata.org/entity/Q204917"
+  ],
+  "http://www.wikidata.org/entity/Q111305456": [
+    "http://www.wikidata.org/entity/Q591109"
+  ],
+  "http://www.wikidata.org/entity/Q11308619": [
+    "http://www.wikidata.org/entity/Q163829"
+  ],
+  "http://www.wikidata.org/entity/Q113637113": [
+    "http://www.wikidata.org/entity/Q2096912"
+  ],
+  "http://www.wikidata.org/entity/Q113768233": [
+    "http://www.wikidata.org/entity/Q925985"
+  ],
+  "http://www.wikidata.org/entity/Q114369765": [
+    "http://www.wikidata.org/entity/Q537750"
+  ],
+  "http://www.wikidata.org/entity/Q114961790": [
+    "http://www.wikidata.org/entity/Q193666"
+  ],
+  "http://www.wikidata.org/entity/Q115246813": [
+    "http://www.wikidata.org/entity/Q230262"
+  ],
+  "http://www.wikidata.org/entity/Q115463529": [
+    "http://www.wikidata.org/entity/Q17099625"
+  ],
+  "http://www.wikidata.org/entity/Q115677260": [
+    "http://www.wikidata.org/entity/Q3354977"
+  ],
+  "http://www.wikidata.org/entity/Q116973500": [
+    "http://www.wikidata.org/entity/Q1585780"
+  ],
+  "http://www.wikidata.org/entity/Q117043724": [
+    "http://www.wikidata.org/entity/Q685206"
+  ],
+  "http://www.wikidata.org/entity/Q117085438": [
+    "http://www.wikidata.org/entity/Q3504809"
+  ],
+  "http://www.wikidata.org/entity/Q117273509": [
+    "http://www.wikidata.org/entity/Q204917",
+    "http://www.wikidata.org/entity/Q133163",
+    "http://www.wikidata.org/entity/Q46384"
+  ],
+  "http://www.wikidata.org/entity/Q117288102": [
+    "http://www.wikidata.org/entity/Q1093290"
+  ],
+  "http://www.wikidata.org/entity/Q117663018": [
+    "http://www.wikidata.org/entity/Q180744"
+  ],
+  "http://www.wikidata.org/entity/Q118397797": [
+    "http://www.wikidata.org/entity/Q209554"
+  ],
+  "http://www.wikidata.org/entity/Q118865": [
+    "http://www.wikidata.org/entity/Q8343"
+  ],
+  "http://www.wikidata.org/entity/Q119722274": [
+    "http://www.wikidata.org/entity/Q1051805"
+  ],
+  "http://www.wikidata.org/entity/Q121087213": [
+    "http://www.wikidata.org/entity/Q13744339"
+  ],
+  "http://www.wikidata.org/entity/Q1214796": [
+    "http://www.wikidata.org/entity/Q80019"
+  ],
+  "http://www.wikidata.org/entity/Q121754124": [
+    "http://www.wikidata.org/entity/Q78987"
+  ],
+  "http://www.wikidata.org/entity/Q12310971": [
+    "http://www.wikidata.org/entity/Q159998"
+  ],
+  "http://www.wikidata.org/entity/Q12360214": [
+    "http://www.wikidata.org/entity/Q46185"
+  ],
+  "http://www.wikidata.org/entity/Q123678324": [
+    "http://www.wikidata.org/entity/Q207691"
+  ],
+  "http://www.wikidata.org/entity/Q12377274": [
+    "http://www.wikidata.org/entity/Q8338"
+  ],
+  "http://www.wikidata.org/entity/Q124369412": [
+    "http://www.wikidata.org/entity/Q717773"
+  ],
+  "http://www.wikidata.org/entity/Q124630895": [
+    "http://www.wikidata.org/entity/Q3500690"
+  ],
+  "http://www.wikidata.org/entity/Q124737050": [
+    "http://www.wikidata.org/entity/Q659216"
+  ],
+  "http://www.wikidata.org/entity/Q125522990": [
+    "http://www.wikidata.org/entity/Q1611652"
+  ],
+  "http://www.wikidata.org/entity/Q1259917": [
+    "http://www.wikidata.org/entity/Q8355"
+  ],
+  "http://www.wikidata.org/entity/Q12795793": [
+    "http://www.wikidata.org/entity/Q220971"
+  ],
+  "http://www.wikidata.org/entity/Q12800682": [
+    "http://www.wikidata.org/entity/Q9798"
+  ],
+  "http://www.wikidata.org/entity/Q12846426": [
+    "http://www.wikidata.org/entity/Q546936"
+  ],
+  "http://www.wikidata.org/entity/Q12868609": [
+    "http://www.wikidata.org/entity/Q11084057",
+    "http://www.wikidata.org/entity/Q290951",
+    "http://www.wikidata.org/entity/Q546936"
+  ],
+  "http://www.wikidata.org/entity/Q12902372": [
+    "http://www.wikidata.org/entity/Q11405"
+  ],
+  "http://www.wikidata.org/entity/Q130606494": [
+    "http://www.wikidata.org/entity/Q2651987"
+  ],
+  "http://www.wikidata.org/entity/Q130757565": [
+    "http://www.wikidata.org/entity/Q187780"
+  ],
+  "http://www.wikidata.org/entity/Q131417411": [
+    "http://www.wikidata.org/entity/Q13408004",
+    "http://www.wikidata.org/entity/Q193666",
+    "http://www.wikidata.org/entity/Q4898607"
+  ],
+  "http://www.wikidata.org/entity/Q132127316": [
+    "http://www.wikidata.org/entity/Q83513"
+  ],
+  "http://www.wikidata.org/entity/Q13219637": [
+    "http://www.wikidata.org/entity/Q8371"
+  ],
+  "http://www.wikidata.org/entity/Q133464591": [
+    "http://www.wikidata.org/entity/Q483994"
+  ],
+  "http://www.wikidata.org/entity/Q134087378": [
+    "http://www.wikidata.org/entity/Q1544746"
+  ],
+  "http://www.wikidata.org/entity/Q135936594": [
+    "http://www.wikidata.org/entity/Q8345"
+  ],
+  "http://www.wikidata.org/entity/Q136324624": [
+    "http://www.wikidata.org/entity/Q201129"
+  ],
+  "http://www.wikidata.org/entity/Q136374172": [
+    "http://www.wikidata.org/entity/Q200823"
+  ],
+  "http://www.wikidata.org/entity/Q136400402": [
+    "http://www.wikidata.org/entity/Q546936"
+  ],
+  "http://www.wikidata.org/entity/Q136400438": [
+    "http://www.wikidata.org/entity/Q743836"
+  ],
+  "http://www.wikidata.org/entity/Q136400449": [
+    "http://www.wikidata.org/entity/Q3574843"
+  ],
+  "http://www.wikidata.org/entity/Q136404940": [
+    "http://www.wikidata.org/entity/Q742168"
+  ],
+  "http://www.wikidata.org/entity/Q136773949": [
+    "http://www.wikidata.org/entity/Q163829"
+  ],
+  "http://www.wikidata.org/entity/Q139945881": [
+    "http://www.wikidata.org/entity/Q2595197",
+    "http://www.wikidata.org/entity/Q59480046"
+  ],
+  "http://www.wikidata.org/entity/Q140668617": [
+    "http://www.wikidata.org/entity/Q845193"
+  ],
+  "http://www.wikidata.org/entity/Q141560519": [
+    "http://www.wikidata.org/entity/Q775570"
+  ],
+  "http://www.wikidata.org/entity/Q16003954": [
+    "http://www.wikidata.org/entity/Q185041",
+    "http://www.wikidata.org/entity/Q42889517",
+    "http://www.wikidata.org/entity/Q8377"
+  ],
+  "http://www.wikidata.org/entity/Q16156383": [
+    "http://www.wikidata.org/entity/Q131168",
+    "http://www.wikidata.org/entity/Q495529"
+  ],
+  "http://www.wikidata.org/entity/Q177220": [
+    "http://www.wikidata.org/entity/Q17172850"
+  ],
+  "http://www.wikidata.org/entity/Q181922": [
+    "http://www.wikidata.org/entity/Q12634515",
+    "http://www.wikidata.org/entity/Q17172850"
+  ],
+  "http://www.wikidata.org/entity/Q18224494": [
+    "http://www.wikidata.org/entity/Q752638"
+  ],
+  "http://www.wikidata.org/entity/Q18277803": [
+    "http://www.wikidata.org/entity/Q17591720"
+  ],
+  "http://www.wikidata.org/entity/Q1863064": [
+    "http://www.wikidata.org/entity/Q79838"
+  ],
+  "http://www.wikidata.org/entity/Q18749693": [
+    "http://www.wikidata.org/entity/Q505174"
+  ],
+  "http://www.wikidata.org/entity/Q19723482": [
+    "http://www.wikidata.org/entity/Q302497"
+  ],
+  "http://www.wikidata.org/entity/Q19729565": [
+    "http://www.wikidata.org/entity/Q157420",
+    "http://www.wikidata.org/entity/Q1757829",
+    "http://www.wikidata.org/entity/Q25043174",
+    "http://www.wikidata.org/entity/Q2568945",
+    "http://www.wikidata.org/entity/Q685206",
+    "http://www.wikidata.org/entity/Q97477525"
+  ],
+  "http://www.wikidata.org/entity/Q20083902": [
+    "http://www.wikidata.org/entity/Q742180"
+  ],
+  "http://www.wikidata.org/entity/Q20198734": [
+    "http://www.wikidata.org/entity/Q862501"
+  ],
+  "http://www.wikidata.org/entity/Q20791985": [
+    "http://www.wikidata.org/entity/Q215032"
+  ],
+  "http://www.wikidata.org/entity/Q20850090": [
+    "http://www.wikidata.org/entity/Q51290"
+  ],
+  "http://www.wikidata.org/entity/Q21088197": [
+    "http://www.wikidata.org/entity/Q1521313"
+  ],
+  "http://www.wikidata.org/entity/Q21166956": [
+    "http://www.wikidata.org/entity/Q180733"
+  ],
+  "http://www.wikidata.org/entity/Q21234378": [
+    "http://www.wikidata.org/entity/Q17172850"
+  ],
+  "http://www.wikidata.org/entity/Q21550382": [
+    "http://www.wikidata.org/entity/Q8347"
+  ],
+  "http://www.wikidata.org/entity/Q21855974": [
+    "http://www.wikidata.org/entity/Q206987"
+  ],
+  "http://www.wikidata.org/entity/Q22078111": [
+    "http://www.wikidata.org/entity/Q1588017",
+    "http://www.wikidata.org/entity/Q8374"
+  ],
+  "http://www.wikidata.org/entity/Q24067349": [
+    "http://www.wikidata.org/entity/Q719120"
+  ],
+  "http://www.wikidata.org/entity/Q24574678": [
+    "http://www.wikidata.org/entity/Q202027"
+  ],
+  "http://www.wikidata.org/entity/Q2465389": [
+    "http://www.wikidata.org/entity/Q3152896"
+  ],
+  "http://www.wikidata.org/entity/Q25588839": [
+    "http://www.wikidata.org/entity/Q1143814"
+  ],
+  "http://www.wikidata.org/entity/Q25588853": [
+    "http://www.wikidata.org/entity/Q11405"
+  ],
+  "http://www.wikidata.org/entity/Q25616474": [
+    "http://www.wikidata.org/entity/Q181247"
+  ],
+  "http://www.wikidata.org/entity/Q25829748": [
+    "http://www.wikidata.org/entity/Q180744"
+  ],
+  "http://www.wikidata.org/entity/Q26831285": [
+    "http://www.wikidata.org/entity/Q743836"
+  ],
+  "http://www.wikidata.org/entity/Q2699311": [
+    "http://www.wikidata.org/entity/Q208421",
+    "http://www.wikidata.org/entity/Q2781273",
+    "http://www.wikidata.org/entity/Q3083684"
+  ],
+  "http://www.wikidata.org/entity/Q29169123": [
+    "http://www.wikidata.org/entity/Q804099"
+  ],
+  "http://www.wikidata.org/entity/Q3074722": [
+    "http://www.wikidata.org/entity/Q187851"
+  ],
+  "http://www.wikidata.org/entity/Q3127709": [
+    "http://www.wikidata.org/entity/Q47369"
+  ],
+  "http://www.wikidata.org/entity/Q32999759": [
+    "http://www.wikidata.org/entity/Q495529"
+  ],
+  "http://www.wikidata.org/entity/Q3528729": [
+    "http://www.wikidata.org/entity/Q189737"
+  ],
+  "http://www.wikidata.org/entity/Q3560496": [
+    "http://www.wikidata.org/entity/Q510487"
+  ],
+  "http://www.wikidata.org/entity/Q386854": [
+    "http://www.wikidata.org/entity/Q128309"
+  ],
+  "http://www.wikidata.org/entity/Q42535566": [
+    "http://www.wikidata.org/entity/Q2255516"
+  ],
+  "http://www.wikidata.org/entity/Q4351403": [
+    "http://www.wikidata.org/entity/Q133163"
+  ],
+  "http://www.wikidata.org/entity/Q47409022": [
+    "http://www.wikidata.org/entity/Q645977"
+  ],
+  "http://www.wikidata.org/entity/Q47456580": [
+    "http://www.wikidata.org/entity/Q191000"
+  ],
+  "http://www.wikidata.org/entity/Q4807148": [
+    "http://www.wikidata.org/entity/Q8347"
+  ],
+  "http://www.wikidata.org/entity/Q4854747": [
+    "http://www.wikidata.org/entity/Q262414"
+  ],
+  "http://www.wikidata.org/entity/Q486748": [
+    "http://www.wikidata.org/entity/Q5994"
+  ],
+  "http://www.wikidata.org/entity/Q51397277": [
+    "http://www.wikidata.org/entity/Q930531"
+  ],
+  "http://www.wikidata.org/entity/Q51679083": [
+    "http://www.wikidata.org/entity/Q229205"
+  ],
+  "http://www.wikidata.org/entity/Q51844772": [
+    "http://www.wikidata.org/entity/Q241337"
+  ],
+  "http://www.wikidata.org/entity/Q53713594": [
+    "http://www.wikidata.org/entity/Q6321200"
+  ],
+  "http://www.wikidata.org/entity/Q5371902": [
+    "http://www.wikidata.org/entity/Q81982"
+  ],
+  "http://www.wikidata.org/entity/Q544972": [
+    "http://www.wikidata.org/entity/Q8350"
+  ],
+  "http://www.wikidata.org/entity/Q54844699": [
+    "http://www.wikidata.org/entity/Q12460259",
+    "http://www.wikidata.org/entity/Q213461"
+  ],
+  "http://www.wikidata.org/entity/Q55389920": [
+    "http://www.wikidata.org/entity/Q324299",
+    "http://www.wikidata.org/entity/Q3528106"
+  ],
+  "http://www.wikidata.org/entity/Q55977806": [
+    "http://www.wikidata.org/entity/Q76239"
+  ],
+  "http://www.wikidata.org/entity/Q56418646": [
+    "http://www.wikidata.org/entity/Q178389"
+  ],
+  "http://www.wikidata.org/entity/Q56441179": [
+    "http://www.wikidata.org/entity/Q941492"
+  ],
+  "http://www.wikidata.org/entity/Q584301": [
+    "http://www.wikidata.org/entity/Q46185",
+    "http://www.wikidata.org/entity/Q80019"
+  ],
+  "http://www.wikidata.org/entity/Q587524": [
+    "http://www.wikidata.org/entity/Q101401"
+  ],
+  "http://www.wikidata.org/entity/Q59139094": [
+    "http://www.wikidata.org/entity/Q204638"
+  ],
+  "http://www.wikidata.org/entity/Q60643157": [
+    "http://www.wikidata.org/entity/Q61285"
+  ],
+  "http://www.wikidata.org/entity/Q61947786": [
+    "http://www.wikidata.org/entity/Q8338"
+  ],
+  "http://www.wikidata.org/entity/Q765778": [
+    "http://www.wikidata.org/entity/Q1444"
+  ],
+  "http://www.wikidata.org/entity/Q63643090": [
+    "http://www.wikidata.org/entity/Q17172850"
+  ],
+  "http://www.wikidata.org/entity/Q63959314": [
+    "http://www.wikidata.org/entity/Q1112687"
+  ],
+  "http://www.wikidata.org/entity/Q64168477": [
+    "http://www.wikidata.org/entity/Q209554"
+  ],
+  "http://www.wikidata.org/entity/Q64169725": [
+    "http://www.wikidata.org/entity/Q80284"
+  ],
+  "http://www.wikidata.org/entity/Q64353861": [
+    "http://www.wikidata.org/entity/Q810447"
+  ],
+  "http://www.wikidata.org/entity/Q64354204": [
+    "http://www.wikidata.org/entity/Q46185"
+  ],
+  "http://www.wikidata.org/entity/Q6554404": [
+    "http://www.wikidata.org/entity/Q19754610",
+    "http://www.wikidata.org/entity/Q750934"
+  ],
+  "http://www.wikidata.org/entity/Q65554756": [
+    "http://www.wikidata.org/entity/Q2617520",
+    "http://www.wikidata.org/entity/Q5163252"
+  ],
+  "http://www.wikidata.org/entity/Q66357406": [
+    "http://www.wikidata.org/entity/Q15976349"
+  ],
+  "http://www.wikidata.org/entity/Q66357787": [
+    "http://www.wikidata.org/entity/Q1444"
+  ],
+  "http://www.wikidata.org/entity/Q66712090": [
+    "http://www.wikidata.org/entity/Q202027"
+  ],
+  "http://www.wikidata.org/entity/Q66759319": [
+    "http://www.wikidata.org/entity/Q1901997"
+  ],
+  "http://www.wikidata.org/entity/Q691031": [
+  ],
+  "http://www.wikidata.org/entity/Q6935058": [
+    "http://www.wikidata.org/entity/Q3152896"
+  ],
+  "http://www.wikidata.org/entity/Q7131406": [
+    "http://www.wikidata.org/entity/Q6610630"
+  ],
+  "http://www.wikidata.org/entity/Q72268111": [
+    "http://www.wikidata.org/entity/Q890731"
+  ],
+  "http://www.wikidata.org/entity/Q79376387": [
+    "http://www.wikidata.org/entity/Q904646"
+  ],
+  "http://www.wikidata.org/entity/Q83638438": [
+    "http://www.wikidata.org/entity/Q917571"
+  ],
+  "http://www.wikidata.org/entity/Q855091": [
+    "http://www.wikidata.org/entity/Q6607"
+  ],
+  "http://www.wikidata.org/entity/Q85873795": [
+    "http://www.wikidata.org/entity/Q550596"
+  ],
+  "http://www.wikidata.org/entity/Q88105790": [
+    "http://www.wikidata.org/entity/Q593050"
+  ],
+  "http://www.wikidata.org/entity/Q88189094": [
+    "http://www.wikidata.org/entity/Q218802"
+  ],
+  "http://www.wikidata.org/entity/Q899758": [
+    "http://www.wikidata.org/entity/Q80284"
+  ],
+  "http://www.wikidata.org/entity/Q91478678": [
+    "http://www.wikidata.org/entity/Q736874"
+  ],
+  "http://www.wikidata.org/entity/Q94949794": [
+    "http://www.wikidata.org/entity/Q3574205"
+  ],
+  "http://www.wikidata.org/entity/Q95491233": [
+    "http://www.wikidata.org/entity/Q2732859"
+  ],
+  "http://www.wikidata.org/entity/Q95556323": [
+    "http://www.wikidata.org/entity/Q1588017",
+    "http://www.wikidata.org/entity/Q2145031"
+  ],
+  "http://www.wikidata.org/entity/Q96146337": [
+    "http://www.wikidata.org/entity/Q207821"
+  ],
+  "http://www.wikidata.org/entity/Q9648008": [
+    "http://www.wikidata.org/entity/Q258896"
+  ],
+  "http://www.wikidata.org/entity/Q97468869": [
+    "http://www.wikidata.org/entity/Q97477525"
+  ],
+  "http://www.wikidata.org/entity/Q97572814": [
+    "http://www.wikidata.org/entity/Q173453"
+  ],
+  "http://www.wikidata.org/entity/Q99576286": [
+    "http://www.wikidata.org/entity/Q106773111",
+    "http://www.wikidata.org/entity/Q2912399",
+    "http://www.wikidata.org/entity/Q504847"
+  ]
+}

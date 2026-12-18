@@ -539,7 +539,7 @@
       "quantity": ""
     },
     {
-      "code": "hp ",
+      "code": "hp",
       "label": "harp ",
       "wd_qid": "Q47369",
       "wd_label": "harp ",
@@ -991,13 +991,6 @@
       "label": "theremin",
       "wd_qid": "Q207691",
       "wd_label": "theremin",
-      "quantity": ""
-    },
-    {
-      "code": "timp",
-      "label": "timpani",
-      "wd_qid": "Q189737",
-      "wd_label": "timpani",
       "quantity": ""
     },
     {

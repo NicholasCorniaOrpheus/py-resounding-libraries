@@ -306,6 +306,7 @@ def update_authority_marc(
         session (oauth2): Oauth2 session provided by `pyreslib.koha.oauth2_session` method.
         auth_id (int): Authority ID for the requested record.
         marc_json (dict): JSON dictionary serialization of the record.
+        base_url (str): Koha API url from credentials.
 
     Returns:
         `None`
@@ -341,8 +342,45 @@ def update_authority_marc(
 
     return None
 
+def add_authority_marc(
+    session, marc_json: dict, base_url: str, auth_type: str
+):
+    """Add new authority record given a MARC-in-JSON payload via Koha API.
 
-def update_biblio_marc(session, biblio_id: int, marc_json: dict, base_url: str) -> dict:
+    Args:
+        session (oauth2): Oauth2 session provided by `pyreslib.koha.oauth2_session` method.
+        marc_json (dict): JSON dictionary serialization of the record.
+        base_url (str): Koha API url from credentials.
+        auth_type (str): Authority type for 942 field.
+
+    Returns:
+        `None`
+
+    """
+    headers = {
+        "Accept": "application/json",
+        "Content-type": "application/marc-in-json",
+        "x-authority-type": auth_type,
+    }
+
+    response = session.post(
+        f"{base_url}/authorities",
+        headers=headers,
+        data=json.dumps(
+            marc_json
+        ),  # dumps serializes the Python dictionary into JSON string
+    )
+
+    if response.status_code == 201:
+        created_authority = response.json()
+        print(f"Authority created successfully! Auth ID: {created_authority.get('authority_id')}")
+    else:
+        print(f"Error {response.status_code}: {response.text}")
+
+
+
+
+def update_biblio_marc(session, biblio_id: int, marc_json: dict, base_url: str, framework_id: int = None) -> dict:
     """Update biblio record given a MARC-in-JSON payload via Koha API.
 
     Args:
@@ -350,6 +388,7 @@ def update_biblio_marc(session, biblio_id: int, marc_json: dict, base_url: str) 
         biblio_id (int): Biblio ID for the requested record.
         marc_json (dict): JSON dictionary serialization of the record.
         base_url (str): Koha API url from credentials.
+        framework_id (int): ID for the new framework (only in case it will differ from original. Default is None )
 
     Returns:
         `None`
@@ -361,9 +400,10 @@ def update_biblio_marc(session, biblio_id: int, marc_json: dict, base_url: str) 
 
 
     """
-    framework_id = get_framework_id_biblioitem(
-        session=session, biblio_id=biblio_id, base_url=base_url
-    )
+    if framework_id is None:
+        framework_id = get_framework_id_biblioitem(
+            session=session, biblio_id=biblio_id, base_url=base_url
+        )
     if str(framework_id) != "":
         headers = {
             "Accept": "application/json",

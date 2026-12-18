@@ -1,0 +1,45 @@
+[
+  {
+    "label": "Bavarian State Library",
+    "viewer_urls": [
+      "https://www.digitale-sammlungen.de/en/view/{id}",
+      "https://www.digitale-sammlungen.de/de/view/{id}",
+      "https://www.digitale-sammlungen.de/view/{id}"
+    ],
+    "iiif_url": "https://api.digitale-sammlungen.de/iiif/presentation/v3/{id}/manifest",
+    "id_regex": "[A-Za-z0-9_\\-]+"
+  },
+  {
+    "label": "Royal Library of Belgium",
+    "viewer_urls": ["https://uurl.kbr.be/{id}"],
+    "iiif_url": "https://iiif.kbr.be/manifest/v3/{id}",
+    "id_regex": "[A-Za-z0-9_\\-]+"
+  },
+  {
+    "label": "Austrian National Library",
+    "viewer_urls": ["https://viewer.onb.ac.at/{id}"],
+    "iiif_url": "https://api.onb.ac.at/iiif/presentation/v3/manifest/{id}",
+    "id_regex": "[A-Za-z0-9_\\-]+"
+  },
+  {
+    "label": "University of Utrecht",
+    "viewer_urls": ["https://objects.library.uu.nl/reader/{id}"],
+    "iiif_url": "https://objects.library.uu.nl/manifest/iiif/v3/{id}",
+    "id_regex": "[A-Za-z0-9_\\-]+"
+  },
+  {
+    "label": "Gallica",
+    "viewer_urls": [
+      "https://gallica.bnf.fr/ark:/12148/{id}",
+      "https://gallica.bnf.fr/view3if/ga/ark:/12148/{id}"
+    ],
+    "iiif_url": "https://gallica.bnf.fr/iiif/ark:/12148/{id}/manifest.json",
+    "id_regex": "[A-Za-z0-9]+"
+  },
+  {
+    "label": "Internet Archive",
+    "viewer_urls": ["https://archive.org/details/{id}"],
+    "iiif_url": "https://iiif.archive.org/iiif/{id}/manifest.json",
+    "id_regex": "[A-Za-z0-9_.\\-]+"
+  }
+]

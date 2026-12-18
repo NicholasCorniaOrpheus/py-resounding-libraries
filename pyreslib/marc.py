@@ -281,3 +281,67 @@ def csv2marc(csv_filepath: str, marc_filepath: str, separator: str = "|") -> dic
     f.close()
 
     return record_dict
+
+
+# def create_authority_marc_json(metadata: list) -> dict:
+#     """
+#     Generates a MARC-in-JSON record from a metadata list of dictionary with keys of the form "field": {"subfield": value}
+
+#     metadata = [{"150": {"a": "main_heading"}}, {"450": {"a": "alternative heading"}}, ... ]
+
+#     """
+
+#     # 1. Initialize a blank record (pymarc sets a default 24-char leader)
+#     record = Record(force_utf8=True)
+
+#     # Set Record Type to 'z' (Authority data) at position 6 of the leader
+#     leader = list(record.leader)
+#     leader[6] = "z"
+#     record.leader = "".join(leader)
+
+#     # 2. Add Control Fields (001, 005, 008)
+#     now = datetime.now()
+
+#     if "control_number" in metadata:
+#         record.add_field(Field(tag="001", data=str(metadata["control_number"])))
+
+#     # 005: Date and Time of Latest Transaction (YYYYMMDDHHMMSS.0)
+#     record.add_field(Field(tag="005", data=now.strftime("%Y%m%d%H%M%S.0")))
+
+#     # 008: Fixed-Length Data Elements (must be exactly 40 characters for authorities)
+#     date_entered = now.strftime("%y%m%d")
+#     field_008 = f"{date_entered}n| azannaabn          |a aaa      "
+#     record.add_field(Field(tag="008", data=field_008))
+
+#     # 3. Map Heading Metadata to 1XX (e.g., 100 Personal Name)
+#     if "name" in metadata:
+#         subfields_100 = [Subfield(code="a", value=metadata["name"])]
+#         if "dates" in metadata:
+#             subfields_100.append(Subfield(code="d", value=metadata["dates"]))
+
+#         record.add_field(
+#             Field(tag="100", indicators=Indicators("1", " "), subfields=subfields_100)
+#         )
+
+#     # 4. Map Variant Names (See From Tracings) to 4XX (e.g., 400)
+#     for variant in metadata.get("variants", []):
+#         record.add_field(
+#             Field(
+#                 tag="400",
+#                 indicators=Indicators("1", " "),
+#                 subfields=[Subfield(code="a", value=variant)],
+#             )
+#         )
+
+#     # 5. Map Notes or Sources to 670 (Source Data Found)
+#     if "source" in metadata:
+#         record.add_field(
+#             Field(
+#                 tag="670",
+#                 indicators=Indicators(" ", " "),
+#                 subfields=[Subfield(code="a", value=metadata["source"])],
+#             )
+#         )
+
+#     # 6. Serialize to MARC-in-JSON and return as a Python dict for `requests`
+#     return record.as_dict()
